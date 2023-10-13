@@ -1,0 +1,1 @@
+#(parte de rubrica de planificacion
