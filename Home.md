@@ -1,1 +1,1 @@
-#(parte de rubrica de planificacion
+Wenos dias
