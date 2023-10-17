@@ -32,4 +32,5 @@ Cuando haya diversidad de opiniones hacer una votación democrática.
 2. Java 21
 3. Mariadb
 4. GitHub
-
+5. Vaadin 24
+6. Spring Boot
