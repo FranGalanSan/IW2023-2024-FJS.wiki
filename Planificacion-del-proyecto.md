@@ -1,12 +1,20 @@
 #Roles asignados
+
+
 Francisco Galán Sánchez: Programador/Analista
+
 Samuel Fernández Peinado: Programador/Scrum master
+
 José Javier García Torrejón: Programador/Tester
+
+
 
 #Roadmap del proyecto
 
 
 #Periodicidad y ubicación de reuniones
+
+
 Nos reuniremos por Discord desde nuestro hogar, una vez por semana.
 
 #Definición del DONE
