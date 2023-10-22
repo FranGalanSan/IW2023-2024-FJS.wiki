@@ -1,7 +1,7 @@
 # Roles asignados
 
 
-## Francisco Galán Sánchez: Programador/Analista
+Francisco Galán Sánchez: Programador/Analista
 
 Samuel Fernández Peinado: Programador/Scrum master
 
@@ -24,10 +24,10 @@ Una tarea esta DONE cuando:
 3. Tiene un mínimo de calidad
 4. Tiene que estar subido en GitHub
 
-#Gestión de conflictos
+# Gestión de conflictos
 Cuando haya diversidad de opiniones hacer una votación democrática.
 
-#Selección de herramientas
+# Selección de herramientas
 1. Eclipse
 2. Java 21
 3. Mariadb
