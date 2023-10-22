@@ -1,1 +1,1 @@
-Wenos dias
+Proyecto de la asignatura Ingeniería Web para la creación de una web que gestiona el funcionamiento de una compañía telefónica.
