@@ -1,4 +1,4 @@
-#Roles asignados
+# Roles asignados
 
 
 Francisco Galán Sánchez: Programador/Analista
@@ -9,15 +9,15 @@ José Javier García Torrejón: Programador/Tester
 
 
 
-#Roadmap del proyecto
+# Roadmap del proyecto
 
 
-#Periodicidad y ubicación de reuniones
+# Periodicidad y ubicación de reuniones
 
 
 Nos reuniremos por Discord desde nuestro hogar, una vez por semana.
 
-#Definición del DONE
+# Definición del DONE
 Una tarea esta DONE cuando:
 1. Funciona para el desarrollador
 2. Ha sido testeada por otro compañero del equipo
