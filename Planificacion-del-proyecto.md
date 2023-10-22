@@ -1,7 +1,7 @@
 # Roles asignados
 
 
-Francisco Galán Sánchez: Programador/Analista
+## Francisco Galán Sánchez: Programador/Analista
 
 Samuel Fernández Peinado: Programador/Scrum master
 
