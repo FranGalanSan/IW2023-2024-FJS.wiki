@@ -34,3 +34,6 @@ Cuando haya diversidad de opiniones hacer una votación democrática.
 4. GitHub
 5. Vaadin 24
 6. Spring Boot
+7. Balsamiq
+8. Visual Studio Code
+9. GitMind
